@@ -5,7 +5,7 @@ import jgame.JGObject;
 
 public class BossZombie extends JGObject
 {
-	private static final double FULL_HP = 350;
+	private static final double FULL_HP = 1800;
 	private static final int THIRD_ROW = 2;
 	private static final int ATTACK_INTERVAL = 900;
 	private static final int RAGE_ATTACK_INTERVAL = 480;

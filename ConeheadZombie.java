@@ -8,8 +8,8 @@ public class ConeheadZombie extends JGObject
 	private static final double BASE_SPEED = -0.3;
 	private static final double ICE_SLOW_MULTIPLIER = 0.7;
 	private static final int ICE_SLOW_TIME = 300;
-	private double hp = 20;
-	private double fullHp = 20;
+	private double hp = 25;
+	private double fullHp = 25;
 	private main game;
 	private boolean eating = false;
 	private boolean killCounted = false;

@@ -7,8 +7,8 @@ public class BucketZombie extends JGObject {
     private static final double BASE_SPEED = -0.25;
     private static final double ICE_SLOW_MULTIPLIER = 0.7;
     private static final int ICE_SLOW_TIME = 300;
-    private double hp = 35;
-    private double fullHp = 35;
+    private double hp = 60;
+    private double fullHp = 60;
     private main game;
     private boolean eating = false;
     private boolean killCounted = false;
